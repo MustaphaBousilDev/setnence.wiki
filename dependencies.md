@@ -38,4 +38,4 @@ react router dom est une bibliothèque populaire pour gérer la navigation dans 
 react toastify est une bibliothèque React populaire utilisée pour afficher des notifications (toasts) dans vos applications web. Les toasts sont des messages d'information qui apparaissent généralement en haut ou en bas de l'écran et fournissent une brève rétroaction à l'utilisateur.
 
 #### React Query:
-Redux Toolkit est une bibliothèque officielle conçue pour simplifier le processus de gestion de l'état avec Redux. Elle fournit un ensemble d'outils et de conventions pour accélérer le développement d'applications Redux, tout en réduisant la quantité de code boilerplate nécessaire.
+React Query est une bibliothèque officielle conçue pour simplifier le processus de gestion de l'état avec et cache et parralele query.  tout en réduisant la quantité de code boilerplate nécessaire.
