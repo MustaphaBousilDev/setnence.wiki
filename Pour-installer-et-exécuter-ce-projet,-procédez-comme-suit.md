@@ -7,4 +7,4 @@
 7. Accédez au répertoire du projet à l'aide de la commande `cd frontend`
 8. Installez les dépendances requises à l'aide de la commande `npm install`
 9. Démarrez le serveur à l'aide de la commande `npm run dev`
-10. Ouvrez votre navigateur Web et accédez à `http://localhost:5173` pour afficher l'application.
+10. Ouvrez votre navigateur Web et accédez à `http://localhost:5174` pour afficher l'application.
