@@ -1,4 +1,4 @@
-1. Clonez le référentiel sur votre machine locale à l'aide de la commande `https://github.com/RachidDaoudii/app_syndicale.git`
+1. Clonez le référentiel sur votre machine locale à l'aide de la commande `https://github.com/MustaphaBousilDev/setnence.git`
 2. Accédez au répertoire du projet à l'aide de la commande `cd backend`
 3. Installez les dépendances requises à l'aide de la commande `npm install`
 4. configurez les informations de votre base de données dans le fichier env
